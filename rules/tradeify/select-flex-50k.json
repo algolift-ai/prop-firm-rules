@@ -11,7 +11,7 @@
     "status": "active",
     "source_url": "https://tradeify.co/"
   },
-  "rules_verified": "2026-10-16",
+  "rules_verified": null,
   "prices_verified": "2026-10-16",
   "rules": {
     "account": {
@@ -145,7 +145,7 @@
         "value": 100,
         "unit": "usd",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "drawdown_after_payout": {
@@ -226,15 +226,15 @@
         "value": 5,
         "unit": "trading_days",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "winning_day_min_profit": {
         "value": 150,
         "unit": "usd",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
-        "status": "verified"
+        "verified": "2026-10-29",
+        "status": "differs"
       },
       "consistency_max_day_pct": {
         "value": null,
@@ -261,7 +261,7 @@
         "value": 0,
         "unit": "usd",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "max_payout": {
@@ -275,7 +275,7 @@
         "value": 50,
         "unit": "percent",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "max_payout_pct_of_balance": {
@@ -296,8 +296,8 @@
         "value": 90,
         "unit": "percent",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
-        "status": "verified"
+        "verified": "2026-10-29",
+        "status": "differs"
       },
       "lifetime_max_payouts": {
         "value": null,

@@ -101,7 +101,7 @@
         "value": null,
         "unit": "calendar_days",
         "source_url": "https://myfundedfutures.com/how-it-works",
-        "verified": "2026-10-21",
+        "verified": "2026-11-28",
         "status": "verified"
       },
       "max_contracts": {
@@ -354,7 +354,7 @@
   ],
   "generated": {
     "engine_id": "mffu-flex-25k",
-    "engine_sha256": "83a05ab8be6e35b82b2318bf4497e737948e4aae814e393ce64778efa3bf4063",
+    "engine_sha256": "a75c37f5860f071f1bc88030feea2100ba8ac5db6238041df68753f5ef1ce1df",
     "values_sha256": "c5e36cb5b2cba5f3178d8563309f52470a8383ec0c28fbfbf8fdf4da251337c1"
   }
 }

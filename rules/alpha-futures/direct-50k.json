@@ -1,0 +1,277 @@
+{
+  "$schema": "../../schema.json",
+  "id": "alpha-futures/direct-50k",
+  "firm": {
+    "slug": "alpha-futures",
+    "name": "Alpha Futures"
+  },
+  "plan": {
+    "slug": "direct-50k",
+    "name": "Direct 50K",
+    "status": "active",
+    "source_url": "https://alpha-futures.com/product/direct"
+  },
+  "rules_verified": null,
+  "prices_verified": "2026-10-16",
+  "rules": {
+    "account": {
+      "size": {
+        "value": 50000,
+        "unit": "usd",
+        "source_url": "https://alpha-futures.com/product/direct",
+        "verified": "2026-10-28",
+        "status": "differs"
+      },
+      "instant_funding": {
+        "value": true,
+        "unit": "flag",
+        "source_url": "https://alpha-futures.com/product/direct",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_day_start": {
+        "value": "18:00",
+        "unit": "clock_new_york",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492096-what-and-when-you-can-trade",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "trading_hours": {
+        "value": {
+          "start": "18:00",
+          "end": "16:20"
+        },
+        "unit": "time_window",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492096-what-and-when-you-can-trade",
+        "verified": "2026-10-16",
+        "status": "verified"
+      }
+    },
+    "evaluation": null,
+    "funded": {
+      "starting_balance": {
+        "value": 50000,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "max_drawdown": {
+        "value": 2000,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "drawdown_stops_above_start": {
+        "value": 0,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "drawdown_after_payout": {
+        "value": null,
+        "unit": "payout_lock",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "daily_loss_limit": {
+        "value": 1000,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "max_contracts": {
+        "value": 4,
+        "unit": "contracts",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "contract_scaling": {
+        "value": null,
+        "unit": "contract_scaling",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "reduced_size_until_buffer": {
+        "value": null,
+        "unit": "reduced_size",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      }
+    },
+    "payouts": {
+      "min_trading_days": {
+        "value": 5,
+        "unit": "trading_days",
+        "source_url": "https://alpha-futures.com/terms-and-conditions",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_calendar_days_between": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "min_winning_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "winning_day_min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": 20,
+        "unit": "percent",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492048-consistency-rule",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "profit_basis": {
+        "value": "since_last_payout",
+        "unit": "choice",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "min_profit": {
+        "value": [
+          3000,
+          2000
+        ],
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "buffer": {
+        "value": 0,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "max_payout": {
+        "value": 2000,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "max_payout_pct_of_profit": {
+        "value": 50,
+        "unit": "percent",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      },
+      "max_payout_pct_of_balance": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "max_payout_multiple_of_recent_profit": {
+        "value": null,
+        "unit": "multiple",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "profit_split_pct": {
+        "value": 90,
+        "unit": "percent",
+        "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "lifetime_max_payouts": {
+        "value": null,
+        "unit": "count",
+        "source_url": "https://help.alpha-futures.com/en/articles/10743344-path-to-live-structure",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "lifetime_max_payout_usd": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://help.alpha-futures.com/en/articles/10743344-path-to-live-structure",
+        "verified": "2026-10-16",
+        "status": "verified"
+      }
+    }
+  },
+  "prices": {
+    "evaluation_fee": {
+      "value": 519,
+      "unit": "usd",
+      "source_url": "https://alpha-futures.com/product/direct",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "recurring_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "recurring_fee_every_days": {
+      "value": null,
+      "unit": "calendar_days",
+      "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "reset_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": "https://help.alpha-futures.com/en/articles/9492077-reset",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "activation_fee": {
+      "value": 0,
+      "unit": "usd",
+      "source_url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+      "verified": "2026-10-16",
+      "status": "verified"
+    }
+  },
+  "simulation_notes": [],
+  "generated": {
+    "engine_id": "alpha-futures-direct-50k",
+    "engine_sha256": "6d6c61c6ab83d6b616c274ac04fd4ecfd038a3e95ac87b85124e0b382d39b0b8",
+    "values_sha256": "d42833e5bde760737f5eecd8bf6566d49785f56684262361bde181e7d7a28066"
+  }
+}

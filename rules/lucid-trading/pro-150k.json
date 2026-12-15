@@ -1,0 +1,348 @@
+{
+  "$schema": "../../schema.json",
+  "id": "lucid-trading/pro-150k",
+  "firm": {
+    "slug": "lucid-trading",
+    "name": "Lucid Trading"
+  },
+  "plan": {
+    "slug": "pro-150k",
+    "name": "LucidPro 150K",
+    "status": "active",
+    "source_url": "https://lucidtrading.com/"
+  },
+  "rules_verified": null,
+  "prices_verified": "2026-10-16",
+  "rules": {
+    "account": {
+      "size": {
+        "value": 150000,
+        "unit": "usd",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "instant_funding": {
+        "value": false,
+        "unit": "flag",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "trading_day_start": {
+        "value": "18:00",
+        "unit": "clock_new_york",
+        "source_url": "https://support.lucidtrading.com/en/articles/11404729-allowed-trading-times",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_hours": {
+        "value": {
+          "start": "18:00",
+          "end": "16:45"
+        },
+        "unit": "time_window",
+        "source_url": "https://support.lucidtrading.com/en/articles/11404729-allowed-trading-times",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "evaluation": {
+      "profit_target": {
+        "value": 9000,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_drawdown": {
+        "value": 4500,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_at": {
+        "value": "starting_balance",
+        "unit": "choice",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "daily_loss_limit": {
+        "value": 2700,
+        "unit": "usd",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "min_trading_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "time_limit_days": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_contracts": {
+        "value": 10,
+        "unit": "contracts",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://support.lucidtrading.com/en/articles/12945808-lucidflex-scaling-plan",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "funded": {
+      "starting_balance": {
+        "value": 150000,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_drawdown": {
+        "value": 4500,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_above_start": {
+        "value": 100,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_after_payout": {
+        "value": null,
+        "unit": "payout_lock",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      },
+      "daily_loss_limit": {
+        "value": 2700,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_contracts": {
+        "value": 10,
+        "unit": "contracts",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_scaling": {
+        "value": null,
+        "unit": "contract_scaling",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "reduced_size_until_buffer": {
+        "value": null,
+        "unit": "reduced_size",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890069-lucidpro-funded-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "payouts": {
+      "min_trading_days": {
+        "value": 3,
+        "unit": "trading_days",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "min_calendar_days_between": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_winning_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "winning_day_min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": 40,
+        "unit": "percent",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890109-lucidpro-consistency-percentage",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_basis": {
+        "value": "since_last_payout",
+        "unit": "choice",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_profit": {
+        "value": 1000,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "buffer": {
+        "value": 4600,
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout": {
+        "value": [
+          3000,
+          3500
+        ],
+        "unit": "usd",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_profit": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_balance": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_multiple_of_recent_profit": {
+        "value": null,
+        "unit": "multiple",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_split_pct": {
+        "value": 90,
+        "unit": "percent",
+        "source_url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payouts": {
+        "value": 5,
+        "unit": "count",
+        "source_url": "https://lucidtrading.com/",
+        "verified": "2026-10-16",
+        "status": "verified"
+      },
+      "lifetime_max_payout_usd": {
+        "value": null,
+        "unit": "usd",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      }
+    }
+  },
+  "prices": {
+    "evaluation_fee": {
+      "value": 245.5,
+      "unit": "usd",
+      "source_url": "https://lucidtrading.com/",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "recurring_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": "https://lucidtrading.com/",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "recurring_fee_every_days": {
+      "value": null,
+      "unit": "calendar_days",
+      "source_url": "https://lucidtrading.com/",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "reset_fee": {
+      "value": 245,
+      "unit": "usd",
+      "source_url": "https://lucidtrading.com/",
+      "verified": "2026-10-16",
+      "status": "verified"
+    },
+    "activation_fee": {
+      "value": 0,
+      "unit": "usd",
+      "source_url": "https://lucidtrading.com/",
+      "verified": "2026-10-16",
+      "status": "verified"
+    }
+  },
+  "simulation_notes": [],
+  "generated": {
+    "engine_id": "lucid-pro-150k",
+    "engine_sha256": "4a4c1ad505ef8d3b361dd699b807accd6cb395a6862b9828b5a158b7e5a37ec3",
+    "values_sha256": "9ab361c8bae5f55262a99f1f8a51cd6e768b93ab4658df1add2b1bd91f35306f"
+  }
+}

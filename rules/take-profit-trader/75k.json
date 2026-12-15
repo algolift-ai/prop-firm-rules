@@ -11,8 +11,8 @@
     "status": "active",
     "source_url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15169070804125-Rule-1-Hit-Your-Profit-Target"
   },
-  "rules_verified": "2026-10-16",
-  "prices_verified": "2026-10-16",
+  "rules_verified": null,
+  "prices_verified": null,
   "rules": {
     "account": {
       "size": {
@@ -80,8 +80,8 @@
         "value": null,
         "unit": "usd",
         "source_url": "https://takeprofittrader.com/",
-        "verified": "2026-10-21",
-        "status": "verified"
+        "verified": "2026-11-23",
+        "status": "differs"
       },
       "consistency_max_day_pct": {
         "value": 50,
@@ -159,8 +159,8 @@
         "value": null,
         "unit": "usd",
         "source_url": "https://takeprofittrader.com/",
-        "verified": "2026-10-21",
-        "status": "verified"
+        "verified": "2026-11-23",
+        "status": "differs"
       },
       "max_contracts": {
         "value": 9,
@@ -252,7 +252,7 @@
         "value": null,
         "unit": "usd",
         "source_url": "https://takeprofittrader.com/",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "max_payout_pct_of_profit": {
@@ -287,14 +287,14 @@
         "value": null,
         "unit": "count",
         "source_url": "https://takeprofittrader.com/",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "lifetime_max_payout_usd": {
         "value": null,
         "unit": "usd",
         "source_url": "https://takeprofittrader.com/",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       }
     }
@@ -304,8 +304,8 @@
       "value": 147,
       "unit": "usd",
       "source_url": "https://takeprofittrader.com/",
-      "verified": "2026-10-21",
-      "status": "verified"
+      "verified": "2026-11-01",
+      "status": "differs"
     },
     "recurring_fee": {
       "value": 147,
@@ -332,7 +332,7 @@
       "value": 130,
       "unit": "usd",
       "source_url": "https://takeprofittrader.com/",
-      "verified": "2026-10-21",
+      "verified": "2026-12-12",
       "status": "verified"
     }
   },

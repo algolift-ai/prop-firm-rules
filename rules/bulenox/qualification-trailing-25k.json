@@ -1,0 +1,355 @@
+{
+  "$schema": "../../schema.json",
+  "id": "bulenox/qualification-trailing-25k",
+  "firm": {
+    "slug": "bulenox",
+    "name": "Bulenox"
+  },
+  "plan": {
+    "slug": "qualification-trailing-25k",
+    "name": "Qualification Option 1 25K",
+    "status": "active",
+    "source_url": "https://bulenox.com/accounts-pricing"
+  },
+  "rules_verified": "2026-12-12",
+  "prices_verified": "2026-12-12",
+  "rules": {
+    "account": {
+      "size": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "instant_funding": {
+        "value": false,
+        "unit": "flag",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_day_start": {
+        "value": "18:00",
+        "unit": "clock_new_york",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_hours": {
+        "value": {
+          "start": "18:00",
+          "end": "16:59"
+        },
+        "unit": "time_window",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "evaluation": {
+      "profit_target": {
+        "value": 1500,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_drawdown": {
+        "value": 1500,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_type": {
+        "value": "intraday",
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_at": {
+        "value": "never",
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "daily_loss_limit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/faq",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_trading_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "time_limit_days": {
+        "value": 30,
+        "unit": "calendar_days",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_contracts": {
+        "value": 3,
+        "unit": "contracts",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "funded": {
+      "starting_balance": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_drawdown": {
+        "value": 1500,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_type": {
+        "value": "intraday",
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_above_start": {
+        "value": 100,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_after_payout": {
+        "value": null,
+        "unit": "payout_lock",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "daily_loss_limit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_contracts": {
+        "value": 3,
+        "unit": "contracts",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_scaling": {
+        "value": null,
+        "unit": "contract_scaling",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "reduced_size_until_buffer": {
+        "value": null,
+        "unit": "reduced_size",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "payouts": {
+      "min_trading_days": {
+        "value": 10,
+        "unit": "trading_days",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_calendar_days_between": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_winning_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "winning_day_min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": 40,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_basis": {
+        "value": "since_funded",
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "buffer": {
+        "value": 1600,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout": {
+        "value": [
+          1000,
+          1000,
+          1000,
+          null
+        ],
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_profit": {
+        "value": [
+          null,
+          null,
+          null,
+          50
+        ],
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_balance": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_multiple_of_recent_profit": {
+        "value": null,
+        "unit": "multiple",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_split_pct": {
+        "value": 90,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payouts": {
+        "value": null,
+        "unit": "count",
+        "source_url": "https://bulenox.com/help-center/funded",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payout_usd": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/funded",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    }
+  },
+  "prices": {
+    "evaluation_fee": {
+      "value": 145,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/accounts-pricing",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "recurring_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/help-center/subscription",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "recurring_fee_every_days": {
+      "value": null,
+      "unit": "calendar_days",
+      "source_url": "https://bulenox.com/help-center/subscription",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "reset_fee": {
+      "value": 78,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/help-center/qualification",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "activation_fee": {
+      "value": 143,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/help-center/master",
+      "verified": "2026-12-12",
+      "status": "verified"
+    }
+  },
+  "simulation_notes": [],
+  "generated": {
+    "engine_id": "bulenox-qualification-trailing-25k",
+    "engine_sha256": "a19c2f2587aa86e0760e9aa5ca8e7f539d604a768d7828c489cd255379d03ae6",
+    "values_sha256": "12f81738f2cd9a70bc2b614cb1489d81b291d0652bdcffac4fdc008bb25c47f8"
+  }
+}

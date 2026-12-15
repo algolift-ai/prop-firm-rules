@@ -1,0 +1,354 @@
+{
+  "$schema": "../../schema.json",
+  "id": "earn2trade/tcp-25k",
+  "firm": {
+    "slug": "earn2trade",
+    "name": "Earn2Trade"
+  },
+  "plan": {
+    "slug": "tcp-25k",
+    "name": "Trader Career Path 25K",
+    "status": "active",
+    "source_url": "https://www.earn2trade.com/trader-career-path"
+  },
+  "rules_verified": null,
+  "prices_verified": null,
+  "rules": {
+    "account": {
+      "size": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "instant_funding": {
+        "value": false,
+        "unit": "flag",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "trading_day_start": {
+        "value": "18:00",
+        "unit": "clock_new_york",
+        "source_url": "https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_hours": {
+        "value": {
+          "start": "18:00",
+          "end": "16:50"
+        },
+        "unit": "time_window",
+        "source_url": "https://help.earn2trade.com/en/articles/3224526-are-there-any-restrictions-on-when-i-can-trade-in-my-evaluation-account",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "evaluation": {
+      "profit_target": {
+        "value": 1750,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-12-01",
+        "status": "differs"
+      },
+      "max_drawdown": {
+        "value": 1500,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-12-01",
+        "status": "differs"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_at": {
+        "value": "starting_balance",
+        "unit": "choice",
+        "source_url": "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "daily_loss_limit": {
+        "value": 550,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-12-01",
+        "status": "differs"
+      },
+      "consistency_max_day_pct": {
+        "value": 30,
+        "unit": "percent",
+        "source_url": "https://help.earn2trade.com/en/articles/3849975-what-is-the-maintain-consistency-rule",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_trading_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "time_limit_days": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "max_contracts": {
+        "value": 3,
+        "unit": "contracts",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      }
+    },
+    "funded": {
+      "starting_balance": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-12-01",
+        "status": "differs"
+      },
+      "max_drawdown": {
+        "value": 1500,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://help.earn2trade.com/en/articles/8117088-drawdown-types",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_above_start": {
+        "value": 0,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/8117088-drawdown-types",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_after_payout": {
+        "value": null,
+        "unit": "payout_lock",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      },
+      "daily_loss_limit": {
+        "value": 550,
+        "unit": "usd",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "max_contracts": {
+        "value": null,
+        "unit": "contracts",
+        "source_url": "https://help.earn2trade.com/en/articles/5922873-what-is-the-progression-ladder-on-the-trader-career-path",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_scaling": {
+        "value": [
+          {
+            "profit_above": 0,
+            "max_contracts": 2
+          },
+          {
+            "profit_above": 1500,
+            "max_contracts": 3
+          }
+        ],
+        "unit": "contract_scaling",
+        "source_url": "https://help.earn2trade.com/en/articles/5922873-what-is-the-progression-ladder-on-the-trader-career-path",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://www.earn2trade.com/trader-career-path",
+        "verified": "2026-11-02",
+        "status": "differs"
+      },
+      "reduced_size_until_buffer": {
+        "value": null,
+        "unit": "reduced_size",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "payouts": {
+      "min_trading_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_calendar_days_between": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_winning_days": {
+        "value": 5,
+        "unit": "trading_days",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "winning_day_min_profit": {
+        "value": 100,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "consistency_max_day_pct": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://help.earn2trade.com/en/articles/3849975-what-is-the-maintain-consistency-rule",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_basis": {
+        "value": "since_last_payout",
+        "unit": "choice",
+        "source_url": null,
+        "verified": "2026-11-29",
+        "status": "not_stated"
+      },
+      "min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "buffer": {
+        "value": 0,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_profit": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_pct_of_balance": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "max_payout_multiple_of_recent_profit": {
+        "value": null,
+        "unit": "multiple",
+        "source_url": "https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "profit_split_pct": {
+        "value": 80,
+        "unit": "percent",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payouts": {
+        "value": null,
+        "unit": "count",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payout_usd": {
+        "value": 1750,
+        "unit": "usd",
+        "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    }
+  },
+  "prices": {
+    "evaluation_fee": {
+      "value": 150,
+      "unit": "usd",
+      "source_url": "https://www.earn2trade.com/purchase",
+      "verified": "2026-11-02",
+      "status": "differs"
+    },
+    "recurring_fee": {
+      "value": 150,
+      "unit": "usd",
+      "source_url": "https://www.earn2trade.com/purchase",
+      "verified": "2026-11-02",
+      "status": "differs"
+    },
+    "recurring_fee_every_days": {
+      "value": 30,
+      "unit": "calendar_days",
+      "source_url": "https://www.earn2trade.com/terms-and-conditions",
+      "verified": "2026-12-01",
+      "status": "differs"
+    },
+    "reset_fee": {
+      "value": 100,
+      "unit": "usd",
+      "source_url": "https://www.earn2trade.com/purchase",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "activation_fee": {
+      "value": 139,
+      "unit": "usd",
+      "source_url": "https://help.earn2trade.com/en/articles/3313030-what-is-the-livesim",
+      "verified": "2026-12-12",
+      "status": "verified"
+    }
+  },
+  "simulation_notes": [],
+  "generated": {
+    "engine_id": "earn2trade-tcp-25k",
+    "engine_sha256": "8f3c33c8228e2d88dbe53cafadeb35efa2bc16d95f3ad30ebd71d037e4ba4dfe",
+    "values_sha256": "76d9e7d347792a9eecf68da2cb1c73e5d3c02d8d5fa84261eb0017c02f335488"
+  }
+}

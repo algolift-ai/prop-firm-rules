@@ -1,0 +1,289 @@
+{
+  "$schema": "../../schema.json",
+  "id": "bulenox/fast-track-eod-25k",
+  "firm": {
+    "slug": "bulenox",
+    "name": "Bulenox"
+  },
+  "plan": {
+    "slug": "fast-track-eod-25k",
+    "name": "Fast Track Option 2 25K",
+    "status": "active",
+    "source_url": "https://bulenox.com/accounts-pricing"
+  },
+  "rules_verified": null,
+  "prices_verified": null,
+  "rules": {
+    "account": {
+      "size": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/accounts-pricing",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "instant_funding": {
+        "value": true,
+        "unit": "flag",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_day_start": {
+        "value": "18:00",
+        "unit": "clock_new_york",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "trading_hours": {
+        "value": {
+          "start": "18:00",
+          "end": "16:59"
+        },
+        "unit": "time_window",
+        "source_url": "https://bulenox.com/help-center/qualification",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    },
+    "evaluation": null,
+    "funded": {
+      "starting_balance": {
+        "value": 25000,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_drawdown": {
+        "value": 1000,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "drawdown_type": {
+        "value": "end_of_day",
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/master",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "drawdown_stops_above_start": {
+        "value": 100,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "drawdown_after_payout": {
+        "value": null,
+        "unit": "payout_lock",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "daily_loss_limit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_contracts": {
+        "value": 2,
+        "unit": "contracts",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_scaling": {
+        "value": null,
+        "unit": "contract_scaling",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "contract_growth": {
+        "value": null,
+        "unit": "contract_growth",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "reduced_size_until_buffer": {
+        "value": null,
+        "unit": "reduced_size",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      }
+    },
+    "payouts": {
+      "min_trading_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "min_calendar_days_between": {
+        "value": null,
+        "unit": "calendar_days",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "min_winning_days": {
+        "value": null,
+        "unit": "trading_days",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "winning_day_min_profit": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "consistency_max_day_pct": {
+        "value": [
+          20,
+          25,
+          30
+        ],
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "profit_basis": {
+        "value": [
+          "since_funded",
+          "since_last_payout"
+        ],
+        "unit": "choice",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "min_profit": {
+        "value": [
+          1500,
+          1000
+        ],
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "buffer": {
+        "value": 100,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_payout": {
+        "value": [
+          1000,
+          1000,
+          1000,
+          1250
+        ],
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_payout_pct_of_profit": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_payout_pct_of_balance": {
+        "value": null,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "max_payout_multiple_of_recent_profit": {
+        "value": null,
+        "unit": "multiple",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "profit_split_pct": {
+        "value": 90,
+        "unit": "percent",
+        "source_url": "https://bulenox.com/help-center/fast-track",
+        "verified": "2026-10-21",
+        "status": "differs"
+      },
+      "lifetime_max_payouts": {
+        "value": null,
+        "unit": "count",
+        "source_url": "https://bulenox.com/help-center/funded",
+        "verified": "2026-12-12",
+        "status": "verified"
+      },
+      "lifetime_max_payout_usd": {
+        "value": null,
+        "unit": "usd",
+        "source_url": "https://bulenox.com/help-center/funded",
+        "verified": "2026-12-12",
+        "status": "verified"
+      }
+    }
+  },
+  "prices": {
+    "evaluation_fee": {
+      "value": 338,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/accounts-pricing",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "recurring_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/help-center/subscription",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "recurring_fee_every_days": {
+      "value": null,
+      "unit": "calendar_days",
+      "source_url": "https://bulenox.com/help-center/subscription",
+      "verified": "2026-12-12",
+      "status": "verified"
+    },
+    "reset_fee": {
+      "value": null,
+      "unit": "usd",
+      "source_url": null,
+      "verified": "2026-11-29",
+      "status": "not_stated"
+    },
+    "activation_fee": {
+      "value": 0,
+      "unit": "usd",
+      "source_url": "https://bulenox.com/help-center/fast-track",
+      "verified": "2026-12-12",
+      "status": "verified"
+    }
+  },
+  "simulation_notes": [],
+  "generated": {
+    "engine_id": "bulenox-fast-track-eod-25k",
+    "engine_sha256": "d480c0cc28f340164423a9da57c166081a98a5bf15bb8d888376ecb1b9590ac4",
+    "values_sha256": "b4acb61db104bcfc64fad30de12e917037195358f0015824bed686686ec12737"
+  }
+}

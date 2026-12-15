@@ -3,9 +3,9 @@
   "recheck_window_days": 45,
   "registry": {
     "format": "algolift-prop-registry/1",
-    "version": 2,
-    "sha256": "492b0be5febff64da6e568d5c7253538b8c92d82178c65187e65a4c1e7e9f752",
-    "published_at": "2026-10-21T19:33:39.151Z"
+    "version": 5,
+    "sha256": "a8479569c4662e4b6b4385270a555f3369d141c740504c19e742895cc39e3a89",
+    "published_at": "2026-12-12T14:06:41.079Z"
   },
   "plans": [
     {
@@ -13,24 +13,24 @@
       "path": "rules/topstep/50k.json",
       "firm": "Topstep",
       "plan": "50K Combine",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
     },
     {
       "id": "topstep/100k",
       "path": "rules/topstep/100k.json",
       "firm": "Topstep",
       "plan": "100K Combine",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
     },
     {
       "id": "topstep/150k",
       "path": "rules/topstep/150k.json",
       "firm": "Topstep",
       "plan": "150K Combine",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
     },
     {
       "id": "apex/eod-25k",
@@ -213,7 +213,7 @@
       "path": "rules/tradeify/select-flex-25k.json",
       "firm": "Tradeify",
       "plan": "Select Flex 25K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -221,7 +221,7 @@
       "path": "rules/tradeify/select-flex-50k.json",
       "firm": "Tradeify",
       "plan": "Select Flex 50K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -229,7 +229,7 @@
       "path": "rules/tradeify/select-flex-100k.json",
       "firm": "Tradeify",
       "plan": "Select Flex 100K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -237,7 +237,7 @@
       "path": "rules/tradeify/select-flex-150k.json",
       "firm": "Tradeify",
       "plan": "Select Flex 150K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -245,7 +245,7 @@
       "path": "rules/tradeify/select-daily-25k.json",
       "firm": "Tradeify",
       "plan": "Select Daily 25K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -253,7 +253,7 @@
       "path": "rules/tradeify/select-daily-50k.json",
       "firm": "Tradeify",
       "plan": "Select Daily 50K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -261,7 +261,7 @@
       "path": "rules/tradeify/select-daily-100k.json",
       "firm": "Tradeify",
       "plan": "Select Daily 100K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -269,7 +269,7 @@
       "path": "rules/tradeify/select-daily-150k.json",
       "firm": "Tradeify",
       "plan": "Select Daily 150K",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
     },
     {
@@ -309,112 +309,608 @@
       "path": "rules/tradeday/fp-50k.json",
       "firm": "TradeDay",
       "plan": "Fast Pass 50K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/fp-100k",
       "path": "rules/tradeday/fp-100k.json",
       "firm": "TradeDay",
       "plan": "Fast Pass 100K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/fp-150k",
       "path": "rules/tradeday/fp-150k.json",
       "firm": "TradeDay",
       "plan": "Fast Pass 150K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-intraday-50k",
       "path": "rules/tradeday/qp-intraday-50k.json",
       "firm": "TradeDay",
       "plan": "QP Intraday 50K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-intraday-100k",
       "path": "rules/tradeday/qp-intraday-100k.json",
       "firm": "TradeDay",
       "plan": "QP Intraday 100K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-intraday-150k",
       "path": "rules/tradeday/qp-intraday-150k.json",
       "firm": "TradeDay",
       "plan": "QP Intraday 150K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-eod-50k",
       "path": "rules/tradeday/qp-eod-50k.json",
       "firm": "TradeDay",
       "plan": "QP EOD 50K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-eod-100k",
       "path": "rules/tradeday/qp-eod-100k.json",
       "firm": "TradeDay",
       "plan": "QP EOD 100K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "tradeday/qp-eod-150k",
       "path": "rules/tradeday/qp-eod-150k.json",
       "firm": "TradeDay",
       "plan": "QP EOD 150K",
-      "rules_verified": "2026-10-21",
-      "prices_verified": "2026-10-21"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "take-profit-trader/25k",
       "path": "rules/take-profit-trader/25k.json",
       "firm": "Take Profit Trader",
       "plan": "25K Test",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-16"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "take-profit-trader/50k",
       "path": "rules/take-profit-trader/50k.json",
       "firm": "Take Profit Trader",
       "plan": "50K Test",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-16"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "take-profit-trader/75k",
       "path": "rules/take-profit-trader/75k.json",
       "firm": "Take Profit Trader",
       "plan": "75K Test",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-16"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "take-profit-trader/100k",
       "path": "rules/take-profit-trader/100k.json",
       "firm": "Take Profit Trader",
       "plan": "100K Test",
-      "rules_verified": "2026-10-16",
-      "prices_verified": "2026-10-16"
+      "rules_verified": null,
+      "prices_verified": null
     },
     {
       "id": "take-profit-trader/150k",
       "path": "rules/take-profit-trader/150k.json",
       "firm": "Take Profit Trader",
       "plan": "150K Test",
-      "rules_verified": "2026-10-16",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/zero-25k",
+      "path": "rules/alpha-futures/zero-25k.json",
+      "firm": "Alpha Futures",
+      "plan": "Zero 25K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/zero-50k",
+      "path": "rules/alpha-futures/zero-50k.json",
+      "firm": "Alpha Futures",
+      "plan": "Zero 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/zero-100k",
+      "path": "rules/alpha-futures/zero-100k.json",
+      "firm": "Alpha Futures",
+      "plan": "Zero 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/standard-50k",
+      "path": "rules/alpha-futures/standard-50k.json",
+      "firm": "Alpha Futures",
+      "plan": "Standard 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/standard-100k",
+      "path": "rules/alpha-futures/standard-100k.json",
+      "firm": "Alpha Futures",
+      "plan": "Standard 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/standard-150k",
+      "path": "rules/alpha-futures/standard-150k.json",
+      "firm": "Alpha Futures",
+      "plan": "Standard 150K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/advanced-50k",
+      "path": "rules/alpha-futures/advanced-50k.json",
+      "firm": "Alpha Futures",
+      "plan": "Advanced 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/advanced-100k",
+      "path": "rules/alpha-futures/advanced-100k.json",
+      "firm": "Alpha Futures",
+      "plan": "Advanced 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/advanced-150k",
+      "path": "rules/alpha-futures/advanced-150k.json",
+      "firm": "Alpha Futures",
+      "plan": "Advanced 150K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "alpha-futures/direct-25k",
+      "path": "rules/alpha-futures/direct-25k.json",
+      "firm": "Alpha Futures",
+      "plan": "Direct 25K",
+      "rules_verified": null,
       "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "alpha-futures/direct-50k",
+      "path": "rules/alpha-futures/direct-50k.json",
+      "firm": "Alpha Futures",
+      "plan": "Direct 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "alpha-futures/direct-100k",
+      "path": "rules/alpha-futures/direct-100k.json",
+      "firm": "Alpha Futures",
+      "plan": "Direct 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "alpha-futures/direct-150k",
+      "path": "rules/alpha-futures/direct-150k.json",
+      "firm": "Alpha Futures",
+      "plan": "Direct 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "bulenox/qualification-trailing-25k",
+      "path": "rules/bulenox/qualification-trailing-25k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 1 25K",
+      "rules_verified": "2026-12-12",
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-trailing-50k",
+      "path": "rules/bulenox/qualification-trailing-50k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 1 50K",
+      "rules_verified": "2026-12-12",
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-trailing-100k",
+      "path": "rules/bulenox/qualification-trailing-100k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 1 100K",
+      "rules_verified": "2026-12-12",
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-trailing-150k",
+      "path": "rules/bulenox/qualification-trailing-150k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 1 150K",
+      "rules_verified": "2026-12-12",
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-eod-25k",
+      "path": "rules/bulenox/qualification-eod-25k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 2 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-eod-50k",
+      "path": "rules/bulenox/qualification-eod-50k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 2 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-eod-100k",
+      "path": "rules/bulenox/qualification-eod-100k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 2 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/qualification-eod-150k",
+      "path": "rules/bulenox/qualification-eod-150k.json",
+      "firm": "Bulenox",
+      "plan": "Qualification Option 2 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "bulenox/fast-track-trailing-25k",
+      "path": "rules/bulenox/fast-track-trailing-25k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 1 25K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-trailing-50k",
+      "path": "rules/bulenox/fast-track-trailing-50k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 1 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-trailing-100k",
+      "path": "rules/bulenox/fast-track-trailing-100k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 1 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-trailing-150k",
+      "path": "rules/bulenox/fast-track-trailing-150k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 1 150K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-eod-25k",
+      "path": "rules/bulenox/fast-track-eod-25k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 2 25K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-eod-50k",
+      "path": "rules/bulenox/fast-track-eod-50k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 2 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-eod-100k",
+      "path": "rules/bulenox/fast-track-eod-100k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 2 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "bulenox/fast-track-eod-150k",
+      "path": "rules/bulenox/fast-track-eod-150k.json",
+      "firm": "Bulenox",
+      "plan": "Fast Track Option 2 150K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/tcp-25k",
+      "path": "rules/earn2trade/tcp-25k.json",
+      "firm": "Earn2Trade",
+      "plan": "Trader Career Path 25K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/tcp-50k",
+      "path": "rules/earn2trade/tcp-50k.json",
+      "firm": "Earn2Trade",
+      "plan": "Trader Career Path 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/tcp-100k",
+      "path": "rules/earn2trade/tcp-100k.json",
+      "firm": "Earn2Trade",
+      "plan": "Trader Career Path 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/gauntlet-mini-50k",
+      "path": "rules/earn2trade/gauntlet-mini-50k.json",
+      "firm": "Earn2Trade",
+      "plan": "Gauntlet Mini 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/gauntlet-mini-100k",
+      "path": "rules/earn2trade/gauntlet-mini-100k.json",
+      "firm": "Earn2Trade",
+      "plan": "Gauntlet Mini 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/gauntlet-mini-150k",
+      "path": "rules/earn2trade/gauntlet-mini-150k.json",
+      "firm": "Earn2Trade",
+      "plan": "Gauntlet Mini 150K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "earn2trade/gauntlet-mini-200k",
+      "path": "rules/earn2trade/gauntlet-mini-200k.json",
+      "firm": "Earn2Trade",
+      "plan": "Gauntlet Mini 200K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "fundednext-futures/flex-50k",
+      "path": "rules/fundednext-futures/flex-50k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Flex 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/flex-100k",
+      "path": "rules/fundednext-futures/flex-100k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Flex 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/flex-150k",
+      "path": "rules/fundednext-futures/flex-150k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Flex 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-pro-25k",
+      "path": "rules/fundednext-futures/rapid-pro-25k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Pro 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-pro-50k",
+      "path": "rules/fundednext-futures/rapid-pro-50k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Pro 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-pro-100k",
+      "path": "rules/fundednext-futures/rapid-pro-100k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Pro 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-daily-25k",
+      "path": "rules/fundednext-futures/rapid-daily-25k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Daily 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-daily-50k",
+      "path": "rules/fundednext-futures/rapid-daily-50k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Daily 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/rapid-daily-100k",
+      "path": "rules/fundednext-futures/rapid-daily-100k.json",
+      "firm": "FundedNext Futures",
+      "plan": "Rapid Daily 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "fundednext-futures/direct",
+      "path": "rules/fundednext-futures/direct.json",
+      "firm": "FundedNext Futures",
+      "plan": "Direct 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-12-12"
+    },
+    {
+      "id": "lucid-trading/pro-25k",
+      "path": "rules/lucid-trading/pro-25k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidPro 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/pro-50k",
+      "path": "rules/lucid-trading/pro-50k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidPro 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/pro-100k",
+      "path": "rules/lucid-trading/pro-100k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidPro 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/pro-150k",
+      "path": "rules/lucid-trading/pro-150k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidPro 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/flex-25k",
+      "path": "rules/lucid-trading/flex-25k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidFlex 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/flex-50k",
+      "path": "rules/lucid-trading/flex-50k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidFlex 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/flex-100k",
+      "path": "rules/lucid-trading/flex-100k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidFlex 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/flex-150k",
+      "path": "rules/lucid-trading/flex-150k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidFlex 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/daily-25k",
+      "path": "rules/lucid-trading/daily-25k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDaily 25K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/daily-50k",
+      "path": "rules/lucid-trading/daily-50k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDaily 50K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/daily-100k",
+      "path": "rules/lucid-trading/daily-100k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDaily 100K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/daily-150k",
+      "path": "rules/lucid-trading/daily-150k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDaily 150K",
+      "rules_verified": null,
+      "prices_verified": "2026-10-16"
+    },
+    {
+      "id": "lucid-trading/direct-25k",
+      "path": "rules/lucid-trading/direct-25k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDirect 25K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "lucid-trading/direct-50k",
+      "path": "rules/lucid-trading/direct-50k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDirect 50K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "lucid-trading/direct-100k",
+      "path": "rules/lucid-trading/direct-100k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDirect 100K",
+      "rules_verified": null,
+      "prices_verified": null
+    },
+    {
+      "id": "lucid-trading/direct-150k",
+      "path": "rules/lucid-trading/direct-150k.json",
+      "firm": "Lucid Trading",
+      "plan": "LucidDirect 150K",
+      "rules_verified": null,
+      "prices_verified": null
     }
   ]
 }

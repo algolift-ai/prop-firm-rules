@@ -74,7 +74,7 @@
         "value": 100,
         "unit": "usd",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "drawdown_after_payout": {
@@ -227,7 +227,7 @@
         "value": 90,
         "unit": "percent",
         "source_url": "https://tradeify.co/post/prop-firm-payout-rules-every-funded-trader-should-know",
-        "verified": "2026-10-21",
+        "verified": "2026-12-12",
         "status": "verified"
       },
       "lifetime_max_payouts": {
